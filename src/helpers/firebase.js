@@ -3,13 +3,14 @@ import 'firebase/auth';
 import 'firebase/database';
 
 export const config = {
-  apiKey: 'AIzaSyASPkpXZUbiW2d9Zim08qBrPaFFn9LraOI',
-  authDomain: 'list-grouper.firebaseapp.com',
-  databaseURL: 'https://list-grouper.firebaseio.com',
-  projectId: 'list-grouper',
+  apiKey: 'AIzaSyBS0BG6UMr_sfYHr0-CjCcKxMKwcOcCJKw',
+  authDomain: 'mismith.firebaseapp.com',
+  databaseURL: 'https://mismith.firebaseio.com',
+  projectId: 'firebase-mismith',
 };
 export const idKey = '.key';
 
 export { firebase };
 export const firebaseApp = firebase.initializeApp(config);
-export const db = firebaseApp.database().ref('data');
+firebaseApp.auth().tenantId = 'list-grouper-5qyxc';
+export const db = firebaseApp.database().ref('list-grouper/data');
